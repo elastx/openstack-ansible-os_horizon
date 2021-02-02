@@ -153,6 +153,7 @@ horizon_disallow_iframe_embed: True
 ## Cap the maximun number of threads / workers when a user value is unspecified.
 horizon_wsgi_threads_max: 16
 horizon_wsgi_threads: "{{ [[ansible_processor_vcpus|default(2) // 2, 1] | max, horizon_wsgi_threads_max] | min }}"
+horizon_wsgi_memory_limit: 1000000000
 
 ## Horizon SSL
 horizon_ssl_cert: /etc/ssl/certs/horizon.pem
