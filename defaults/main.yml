@@ -25,8 +25,8 @@ horizon_pip_package_state: "latest"
 horizon_developer_mode: false
 
 ## The git source/branch for Horizon
-horizon_git_repo: https://git.openstack.org/openstack/horizon
-horizon_git_install_branch: "stable/queens"
+horizon_git_repo: https://github.com/elastx/horizon
+horizon_git_install_branch: "elastx/queens"
 
 ## The git source/branch for the Magnum UI plugin
 magnum_dashboard_git_repo: https://git.openstack.org/openstack/magnum-ui
