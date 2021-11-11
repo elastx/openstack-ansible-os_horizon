@@ -427,7 +427,7 @@ OPENSTACK_ENDPOINT_TYPE = '{{ horizon_endpoint_type }}'
 # The number of objects (Swift containers/objects or images) to display
 # on a single page before providing a paging element (a "more" link)
 # to paginate results.
-API_RESULT_LIMIT = 1000
+API_RESULT_LIMIT = 10000
 API_RESULT_PAGE_SIZE = 20
 
 # The size of chunk in bytes for downloading objects from Swift
@@ -836,6 +836,17 @@ AVAILABLE_THEMES = [
 ]
 
 DEFAULT_THEME = '{{ horizon_default_theme }}'
+
+{% if horizon_enable_adjutant_ui | bool %}
+OPENSTACK_REGISTRATION_URL = "{{ adjutant_service_internalurl }}"
+USERNAME_IS_EMAIL = True
+ROLE_TRANSLATIONS = {
+{% for key, value in (horizon_role_translations | dictsort) %}
+    '{{ key }}': _('{{ value }}'){% if not loop.last %},{% endif %}
+
+{% endfor %}
+}
+{% endif %}
 
 # Set arbitrary horizon configuration options
 HORIZON_CONFIG.update({{ horizon_config_overrides }})
