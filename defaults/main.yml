@@ -95,8 +95,8 @@ neutron_vpnaas_dashboard_git_repo: https://opendev.org/openstack/neutron-vpnaas-
 neutron_vpnaas_dashboard_git_install_branch: "{{ horizon_git_track_branch }}"
 
 # The git source/branch for the Adjutant UI plugin
-adjutant_dashboard_git_repo: https://github.com/elastx/adjutant-ui
-adjutant_dashboard_git_install_branch: elastx/train
+adjutant_dashboard_git_repo: https://git.openstack.org/openstack/adjutant-ui
+adjutant_dashboard_git_install_branch: 0.5.1
 
 ## The packages to build from source
 horizon_git_constraints:
