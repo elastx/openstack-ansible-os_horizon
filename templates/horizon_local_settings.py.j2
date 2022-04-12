@@ -427,8 +427,8 @@ OPENSTACK_ENDPOINT_TYPE = '{{ horizon_endpoint_type }}'
 # The number of objects (Swift containers/objects or images) to display
 # on a single page before providing a paging element (a "more" link)
 # to paginate results.
-API_RESULT_LIMIT = 10000
-API_RESULT_PAGE_SIZE = 20
+API_RESULT_LIMIT = 9999
+API_RESULT_PAGE_SIZE = 50
 
 # The size of chunk in bytes for downloading objects from Swift
 SWIFT_FILE_TRANSFER_CHUNK_SIZE = {{ horizon_swift_file_transfer_chunk_size }}
