@@ -442,12 +442,10 @@ TIME_ZONE = "{{ horizon_time_zone }}"
 # can provide a custom callback method to use for sorting. You can also provide
 # a flag for reverse sort. For more info, see
 # http://docs.python.org/2/library/functions.html#sorted
-#CREATE_INSTANCE_FLAVOR_SORT = {
-#    'key': 'name',
-#     # or
-#    'key': my_awesome_callback_method,
-#    'reverse': False,
-#}
+CREATE_INSTANCE_FLAVOR_SORT = {
+    'key': 'name',
+    'reverse': False,
+}
 
 # Set this to True to display an 'Admin Password' field on the Change Password
 # form to verify that it is indeed the admin logged-in who wants to change
